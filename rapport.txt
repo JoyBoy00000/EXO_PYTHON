@@ -1,0 +1,5 @@
+RAPPORT DES SALAIRES PAR DÉPARTEMENT
+----------------------------------
+Informatique : salaire moyen = 3850.00
+Marketing : salaire moyen = 2950.00
+RessourcesHumaines : salaire moyen = 3200.00
